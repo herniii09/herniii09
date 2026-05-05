@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Hola, soy Alejandro
 
-<!--
-**herniii09/herniii09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de SMR (Sistemas Microinformáticos y Redes)  
+🔐 Formación en ciberseguridad y hacking ético  
+⚽ Árbitro de fútbol  
+💻 Apasionado por la informática y la tecnología  
 
-Here are some ideas to get you started:
+Actualmente estoy ampliando mis conocimientos en:
+- sistemas y redes,
+- reparación y mantenimiento de equipos,
+- desarrollo web,
+- y ciberseguridad.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa especialmente el sector tecnológico y estoy buscando seguir aprendiendo, ganar experiencia y encontrar oportunidades dentro del mundo de la informática.
+
+## 🚀 Tecnologías y áreas que estoy aprendiendo
+- HTML y CSS
+- JavaScript
+- Git y GitHub
+- Windows y Linux
+- Redes y sistemas
+- Ciberseguridad
+- Hacking ético
+
+## 🎯 Objetivos
+- Seguir formándome en informática y ciberseguridad
+- Crear proyectos personales
+- Mejorar mis habilidades técnicas
+- Conseguir experiencia profesional en el sector IT
+
+## 📫 Contacto
+📧 alejandrohp.tech@hotmail.com
