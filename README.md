@@ -15,7 +15,6 @@ Me interesa especialmente el sector tecnológico y estoy buscando seguir aprendi
 
 ## 🚀 Tecnologías y áreas que estoy aprendiendo
 - HTML y CSS
-- JavaScript
 - Git y GitHub
 - Windows y Linux
 - Redes y sistemas
